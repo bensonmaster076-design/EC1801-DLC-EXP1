@@ -64,6 +64,7 @@ module tb;
 
 endmodule
 ~~~<img width="1916" height="1077" alt="Exp1" src="https://github.com/user-attachments/assets/c8a696ec-1555-4895-b3e1-a37bb590d03f" />
+~~~
 
 
 
